@@ -1,6 +1,8 @@
 ### Effort to run snakeos on Welland NetShare GX ME-752GNS
 
-link: https://github.com/WhitePatches/snake-os/issues/369
+link: https://code.google.com/archive/p/snake-os/issues/369  
+link: https://groups.google.com/forum/#!topic/dealextreme-nas-/XeJUtvHSn50
+link: https://groups.google.com/forum/#!topic/dealextreme-nas-/c8DsbVI_m3Q    
 
 Specs:
 SoC: CNS2183
@@ -54,3 +56,7 @@ default IP address of NAS; 169.254.0.1
 you have to set the IP of your computer to be on the same subnet, in this case that would be a computer ip of 169.254.0.XXX    
 xxx can be any number that's not in use, like .1. pick a number between say 20 and 250 that another device on your network isn't already using.    
 hope that helps.    
+
+
+Packages:    
+link: https://code.google.com/archive/p/snake-os/downloads    
