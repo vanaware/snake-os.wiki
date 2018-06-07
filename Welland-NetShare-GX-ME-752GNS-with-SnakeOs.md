@@ -32,7 +32,7 @@ DO THIS AT YOUR OWN RISK. IF SOMETIHNG GOES WRONG THE DEVICE IS PROBABLY TOAST.
 
 The original firmware updater refuses to install a bootloader that is larger than 65k, u-boot is, so that check needs to be disabled. The main part of the firmware can't be easily modified because it's compressed. To get around this the bootloader is replaced with a modified version that disables the size check after decompressing the firmware.
 
-Make sure the device is running firmware version G5S6070400159D0 1.59 (it's attached  [G5S6070400159D0.bin](files/G5S6070400159D0.bin "G5S6070400159D0.bin)). Using the modified bootloader with a different one would make it randomly overwrite bytes of memory .. that would be bad..
+Make sure the device is running firmware version G5S6070400159D0 1.59 (it's attached  [G5S6070400159D0.bin](files/G5S6070400159D0.bin "G5S6070400159D0.bin")). Using the modified bootloader with a different one would make it randomly overwrite bytes of memory .. that would be bad..
 
 Anyway.. the procedure:
 
